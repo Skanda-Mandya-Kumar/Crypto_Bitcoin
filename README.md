@@ -1,6 +1,18 @@
 # Crypto_Bitcoin
 CUDA SHA-256d proof-of-work laboratory for GPU architecture and performance engineering.
 
+## Motivation
+
+I wanted to try a GPU workload very different from AI matrix multiplication: millions of independent integer-heavy computations.
+
+## Problem Statement
+
+SHA-256d has parallel nonce searches but sequential compression rounds within each hash.
+
+## Project Objectives
+
+Explore CUDA thread mapping, midstate reuse and CPU verification.
+
 ## Build
 ```sh
 git clone https://github.com/Skanda-Mandya-Kumar/Crypto_Bitcoin.git
